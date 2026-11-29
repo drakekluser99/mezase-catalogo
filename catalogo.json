@@ -386,6 +386,46 @@
         "Assistente sanitario"
       ],
       "link": "https://catalogoformazione.inmi.it/corsi/arbovirosi-in-italia-sfide-cliniche-e-di-sanit-pubblica-tra-patogeni-importati-e-circolazione-autoctona"
+    },
+    {
+      "id": "opinabili-certezze",
+      "titolo": "Opinabili certezze",
+      "ente": "Fondazione Infermieri",
+      "crediti": 12,
+      "scadenza": "2027-05-27",
+      "destinatari": "Infermieri e infermieri pediatrici",
+      "perTutti": false,
+      "professioni": [
+        "Infermiere",
+        "Infermiere pediatrico"
+      ],
+      "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/opinabili-certezze/"
+    },
+    {
+      "id": "farmacista-industria-farmaceutica",
+      "titolo": "Il farmacista nell'industria farmaceutica: ruoli, competenze, funzioni e responsabilità",
+      "ente": "FOFI",
+      "crediti": 5,
+      "scadenza": "2027-10-15",
+      "destinatari": "Farmacisti iscritti all'Albo",
+      "perTutti": false,
+      "professioni": [
+        "Farmacista"
+      ],
+      "link": "https://fadfofi.com/il-farmacista-nellindustria-farmaceutica-ruoli-competenze-funzioni-e-responsabilita-in-un-settore-ad-alta-complessita-regolatoria-e-scientifica/"
+    },
+    {
+      "id": "progetto-ascoltami",
+      "titolo": "Progetto AscoltaMi: il ruolo dello psicologo nella psicologia scolastica",
+      "ente": "CNOP (FADPSY)",
+      "crediti": 5,
+      "scadenza": "2027-07-17",
+      "destinatari": "Psicologi iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo"
+      ],
+      "link": "https://corsi.fadpsy.com/course/view.php?id=41"
     }
   ]
 }
