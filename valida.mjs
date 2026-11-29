@@ -57,10 +57,16 @@ for (const [i, c] of (Array.isArray(dati.corsi) ? dati.corsi : []).entries()) {
     if (!Array.isArray(c.professioni) || c.professioni.length === 0) e('professioni deve essere un elenco non vuoto');
     else for (const p of c.professioni) if (!PROFESSIONI.has(p)) e(`professione sconosciuta "${p}"`);
   }
-  if (typeof c.link !== 'string' || !c.link.startsWith('https://')) e('link deve iniziare con https://');
+  let linkOk = false;
+  try {
+    const url = new URL(c.link);
+    linkOk = url.protocol === 'https:' && url.hostname.includes('.') && !url.username && !url.password && c.link.length <= 500;
+  } catch {}
+  if (!linkOk) e('link deve essere un indirizzo https:// valido (come lo accetta l\'app)');
   if (typeof c.scadenza === 'string' && c.scadenza < oggi) avvisi.push(`${dove}: già scaduto il ${c.scadenza} (l'app lo nasconde; si può togliere)`);
 }
 const validi = Array.isArray(dati.corsi) ? dati.corsi.length : 0;
+if (validi > 500) errori.push(`${validi} corsi: l'app ignora un catalogo con più di 500 corsi`);
 if (validi < 5) errori.push(`solo ${validi} corsi: l'app ignora un catalogo con meno di 5 corsi`);
 
 for (const a of avvisi) console.warn(`! ${a}`);
