@@ -1,0 +1,391 @@
+{
+  "formato": 1,
+  "controllato": "2026-11-29",
+  "corsi": [
+    {
+      "id": "cure-palliative",
+      "titolo": "Approccio base alle cure palliative",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 16,
+      "scadenza": "2027-09-02",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://www.eduiss.it/course/view.php?id=702"
+    },
+    {
+      "id": "migranti",
+      "titolo": "Salute della popolazione migrante",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 16,
+      "scadenza": "2026-12-09",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://www.eduiss.it/course/view.php?id=687"
+    },
+    {
+      "id": "dieta-mediterranea",
+      "titolo": "Linee guida Dieta Mediterranea",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 16,
+      "scadenza": "2027-02-18",
+      "destinatari": "Medici, infermieri, dietisti, biologi, psicologi, farmacisti",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Farmacista",
+        "Biologo",
+        "Dietista",
+        "Infermiere",
+        "Infermiere pediatrico",
+        "Psicologo"
+      ],
+      "link": "https://www.eduiss.it/course/view.php?id=711"
+    },
+    {
+      "id": "rete-digitale",
+      "titolo": "Rete e dispositivi digitali in età evolutiva",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 16,
+      "scadenza": "2027-03-22",
+      "destinatari": "Infermieri, medici, psicologi e altre figure sanitarie",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Psicologo",
+        "Educatore professionale",
+        "Infermiere",
+        "Infermiere pediatrico",
+        "Logopedista"
+      ],
+      "link": "https://www.eduiss.it/course/view.php?id=704"
+    },
+    {
+      "id": "sicurezza-ospedale",
+      "titolo": "La sicurezza aziendale in ambito ospedaliero",
+      "ente": "Ospedale Pediatrico Bambino Gesù",
+      "crediti": 9,
+      "scadenza": "2027-03-30",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://opbgfad.accmed.org/course/info.php?id=506"
+    },
+    {
+      "id": "violenza-operatori",
+      "titolo": "Prevenire l'aggressività e la violenza contro gli operatori della salute",
+      "ente": "Fondazione Infermieri",
+      "crediti": 39.6,
+      "scadenza": "2027-06-02",
+      "destinatari": "Infermieri e infermieri pediatrici",
+      "perTutti": false,
+      "professioni": [
+        "Infermiere",
+        "Infermiere pediatrico"
+      ],
+      "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/prevenire-riconoscere-e-disinnescare-laggressivita-e-la-violenza-contro-gli-operatori-della-salute-2/"
+    },
+    {
+      "id": "vaccini-farmacia",
+      "titolo": "Vaccini antinfluenzale e anti Covid-19 in farmacia",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 20.8,
+      "scadenza": "2027-09-24",
+      "destinatari": "Farmacisti che non hanno seguito le edizioni precedenti",
+      "perTutti": false,
+      "professioni": [
+        "Farmacista"
+      ],
+      "link": "https://www.eduiss.it/course/view.php?id=715"
+    },
+    {
+      "id": "cure-primarie",
+      "titolo": "Approccio community-based per le cure primarie",
+      "ente": "Spazio IRIS",
+      "crediti": 3,
+      "scadenza": "2027-10-09",
+      "destinatari": "Psicologi, psicoterapeuti, dirigenti sanitari, medici di medicina generale, area sociale",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo",
+        "Medico chirurgo"
+      ],
+      "link": "https://www.spazioiris.it/project/lapproccio-community-based-per-lo-sviluppo-delle-cure-primarie-nel-riassetto-del-servizio-sanitario/"
+    },
+    {
+      "id": "ica-rsa-management",
+      "titolo": "Infezioni correlate all'assistenza nelle RSA: management e direzione strategica",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 20.8,
+      "scadenza": "2027-02-18",
+      "destinatari": "Tutte le professioni sanitarie, soprattutto risk manager e dirigenti delle RSA",
+      "perTutti": true,
+      "link": "https://www.eduiss.it/course/view.php?id=685"
+    },
+    {
+      "id": "ica-rsa-buone-pratiche",
+      "titolo": "Infezioni correlate all'assistenza: buone pratiche nelle RSA",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 20.8,
+      "scadenza": "2027-02-15",
+      "destinatari": "Tutte le professioni sanitarie, soprattutto operatori e OSS delle RSA",
+      "perTutti": true,
+      "link": "https://www.eduiss.it/course/view.php?id=686"
+    },
+    {
+      "id": "fentanyl",
+      "titolo": "Fentanyl e oppioidi sintetici: gestione clinica, rischi e strategie di intervento",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 16,
+      "scadenza": "2027-05-17",
+      "destinatari": "Tutte le professioni sanitarie, in particolare emergenza-urgenza",
+      "perTutti": true,
+      "link": "https://www.eduiss.it/course/view.php?id=694"
+    },
+    {
+      "id": "revisioni-sistematiche",
+      "titolo": "La conduzione di revisioni sistematiche per sviluppare raccomandazioni",
+      "ente": "Istituto Superiore di Sanità",
+      "crediti": 16,
+      "scadenza": "2027-05-27",
+      "apertura": "2026-12-02",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://www.eduiss.it/course/view.php?id=713"
+    },
+    {
+      "id": "ia-medicina",
+      "titolo": "Intelligenza artificiale in medicina: principi generali ed esempi applicativi",
+      "ente": "Accademia Nazionale di Medicina",
+      "crediti": 5,
+      "scadenza": "2027-03-30",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://fad.accmed.org/course/info.php?id=2099"
+    },
+    {
+      "id": "dirigente-sicurezza",
+      "titolo": "Il Dirigente per la sicurezza in sanità",
+      "ente": "Ospedale Pediatrico Bambino Gesù",
+      "crediti": 31,
+      "scadenza": "2027-11-30",
+      "apertura": "2026-12-01",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://opbgfad.accmed.org/course/info.php?id=507"
+    },
+    {
+      "id": "nutrizione-pediatrica",
+      "titolo": "Best practice in nutrizione artificiale pediatrica",
+      "ente": "Ospedale Pediatrico Bambino Gesù",
+      "crediti": 6,
+      "scadenza": "2026-12-31",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://opbgfad.accmed.org/course/info.php?id=504"
+    },
+    {
+      "id": "deontologia-medica",
+      "titolo": "Il Codice di Deontologia medica",
+      "ente": "FNOMCeO (FadInMed)",
+      "crediti": 12,
+      "scadenza": "2027-07-14",
+      "destinatari": "Medici chirurghi e odontoiatri iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Odontoiatra"
+      ],
+      "link": "https://portale.fnomceo.it/il-codice-di-deontologia-medica/"
+    },
+    {
+      "id": "terapie-orali-oncologia",
+      "titolo": "Terapie orali e percorsi oncologici innovativi",
+      "ente": "Accademia Nazionale di Medicina",
+      "crediti": 2,
+      "scadenza": "2027-08-31",
+      "destinatari": "Infermieri",
+      "perTutti": false,
+      "professioni": [
+        "Infermiere"
+      ],
+      "link": "https://fad.accmed.org/course/info.php?id=2179"
+    },
+    {
+      "id": "responsabilita-ctu",
+      "titolo": "Responsabilità sanitaria: competenze per CTU, periti e CTP",
+      "ente": "FNO TSRM e PSTRP",
+      "crediti": 20,
+      "scadenza": "2027-03-12",
+      "destinatari": "Iscritti agli Ordini TSRM e PSTRP (area tecnica, riabilitazione, prevenzione)",
+      "perTutti": false,
+      "professioni": [
+        "Fisioterapista",
+        "Logopedista",
+        "Ortottista",
+        "Podologo",
+        "Terapista occupazionale",
+        "Educatore professionale",
+        "Dietista",
+        "Igienista dentale",
+        "Tecnico di laboratorio biomedico",
+        "Tecnico di radiologia medica",
+        "Assistente sanitario",
+        "Tecnico della prevenzione"
+      ],
+      "link": "https://www.tsrm-pstrp.org/index.php/fad-per-i-professionisti-sanitari-con-ruolo-di-ctu-periti-e-ctp/"
+    },
+    {
+      "id": "farmacisti-mimosa",
+      "titolo": "La rete dei farmacisti a supporto delle donne vittime di violenza (Progetto Mimosa)",
+      "ente": "FOFI",
+      "crediti": 9,
+      "scadenza": "2027-11-24",
+      "destinatari": "Farmacisti iscritti all'Albo",
+      "perTutti": false,
+      "professioni": [
+        "Farmacista"
+      ],
+      "link": "https://fadfofi.com/la-rete-dei-farmacisti-a-supporto-delle-donne-vittime-di-violenza-progetto-mimosa/"
+    },
+    {
+      "id": "telemedicina-farmacia",
+      "titolo": "Telemedicina in farmacia: ECG, Holter cardiaco e pressorio, autospirometria",
+      "ente": "FOFI",
+      "crediti": 10.8,
+      "scadenza": "2027-04-26",
+      "destinatari": "Farmacisti iscritti all'Albo",
+      "perTutti": false,
+      "professioni": [
+        "Farmacista"
+      ],
+      "link": "https://fadfofi.com/servizi-di-telemedicina-in-farmacia-ecg-holter-cardiaco-holter-pressorio-autospirometria/"
+    },
+    {
+      "id": "psicologia-perinatale",
+      "titolo": "La psicologia perinatale: accompagnare la vita dal concepimento alla nascita",
+      "ente": "CNOP (FADPSY)",
+      "crediti": 7,
+      "scadenza": "2027-11-18",
+      "destinatari": "Psicologi iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo"
+      ],
+      "link": "https://corsi.fadpsy.com/course/view.php?id=43"
+    },
+    {
+      "id": "choosing-wisely",
+      "titolo": "Choosing Wisely Italy 2026: appropriatezza e qualità delle cure",
+      "ente": "FNOMCeO (FadInMed)",
+      "crediti": 10,
+      "scadenza": "2027-05-14",
+      "destinatari": "Medici e odontoiatri",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Odontoiatra"
+      ],
+      "link": "https://portale.fnomceo.it/choosing-wisely-italy-uno-strumento-per-migliorare-lappropriatezza-e-la-qualita-delle-cure/"
+    },
+    {
+      "id": "pad-violenza",
+      "titolo": "PAD 2026: prevenire e disinnescare la violenza contro i medici",
+      "ente": "FNOMCeO (FadInMed)",
+      "crediti": 10.4,
+      "scadenza": "2027-05-14",
+      "destinatari": "Medici e odontoiatri",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Odontoiatra"
+      ],
+      "link": "https://portale.fnomceo.it/pad-prevention-attention-de-escalation/"
+    },
+    {
+      "id": "radioprotezione",
+      "titolo": "La radioprotezione del paziente",
+      "ente": "FNOMCeO (FadInMed)",
+      "crediti": 7,
+      "scadenza": "2027-05-14",
+      "destinatari": "Medici e odontoiatri (obbligo di radioprotezione 2026-2028)",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Odontoiatra"
+      ],
+      "link": "https://portale.fnomceo.it/la-radioprotezione/"
+    },
+    {
+      "id": "certificato-disabilita",
+      "titolo": "La riforma sulla disabilità: il certificato medico introduttivo",
+      "ente": "FNOMCeO (FadInMed)",
+      "crediti": 10,
+      "scadenza": "2027-06-04",
+      "destinatari": "Medici",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo"
+      ],
+      "link": "https://portale.fnomceo.it/la-riforma-sulla-disabilita-il-certificato-medico-introduttivo-2/"
+    },
+    {
+      "id": "riflessioni-psiche",
+      "titolo": "Riflessioni sulla psiche 2026",
+      "ente": "CNOP (FADPSY)",
+      "crediti": 7,
+      "scadenza": "2027-01-30",
+      "destinatari": "Psicologi iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo"
+      ],
+      "link": "https://corsi.fadpsy.com/course/index.php?categoryid=1"
+    },
+    {
+      "id": "farmacista-normativa",
+      "titolo": "Farmacista: aspetti normativi e pratico-operativi per il tirocinio e la professione",
+      "ente": "FOFI",
+      "crediti": 19.5,
+      "scadenza": "2027-05-06",
+      "destinatari": "Farmacisti",
+      "perTutti": false,
+      "professioni": [
+        "Farmacista"
+      ],
+      "link": "https://fadfofi.com/farmacista-aspetti-normativi-e-pratico-operativi-per-il-tirocinio-e-per-lesercizio-della-professione/"
+    },
+    {
+      "id": "tumori-desmoidi",
+      "titolo": "Farmacia clinica e tumori desmoidi",
+      "ente": "Accademia Nazionale di Medicina",
+      "crediti": 3,
+      "scadenza": "2027-12-14",
+      "apertura": "2026-12-15",
+      "destinatari": "Farmacisti",
+      "perTutti": false,
+      "professioni": [
+        "Farmacista"
+      ],
+      "link": "https://fad.accmed.org/course/info.php?id=2199"
+    },
+    {
+      "id": "arbovirosi",
+      "titolo": "Arbovirosi in Italia: sfide cliniche e di sanità pubblica",
+      "ente": "INMI Lazzaro Spallanzani",
+      "crediti": 4,
+      "scadenza": "2027-06-30",
+      "destinatari": "Medici, infermieri, biologi, farmacisti, veterinari, tecnici di laboratorio e della prevenzione, assistenti sanitari",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Biologo",
+        "Farmacista",
+        "Veterinario",
+        "Infermiere",
+        "Tecnico di laboratorio biomedico",
+        "Tecnico della prevenzione",
+        "Assistente sanitario"
+      ],
+      "link": "https://catalogoformazione.inmi.it/corsi/arbovirosi-in-italia-sfide-cliniche-e-di-sanit-pubblica-tra-patogeni-importati-e-circolazione-autoctona"
+    }
+  ]
+}
