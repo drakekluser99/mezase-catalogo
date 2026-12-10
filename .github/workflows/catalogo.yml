@@ -1,0 +1,19 @@
+name: Pipeline catalogo (manuale)
+
+# Solo avvio manuale: in modalità B non c'è niente da scaricare. Le istantanee reali
+# sono salvate da Yuri sul suo computer (pipeline/snapshot/, non pubblicata) e non arrivano
+# mai su GitHub, quindi uno schedule qui non avrebbe nulla da ingerire.
+on:
+  workflow_dispatch:
+
+jobs:
+  prova-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Prova la pipeline sulla sola istantanea finta (nessun dato reale, nessuna rete verso Agenas)
+      - run: node pipeline/esegui.mjs --solo-prova
+      - run: node valida.mjs catalogo.json
