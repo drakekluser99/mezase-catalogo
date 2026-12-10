@@ -88,3 +88,110 @@ Valgono **se e quando** si passa alla modalità A, e comunque per qualunque acce
 - Verificare le condizioni d'uso e le note legali su agenas.gov.it e ape.agenas.it (non lette qui).
 - Valutare con un legale il quadro normativo sul riuso di dati pubblici e sulle banche dati, e la tutela dei dati personali dei docenti.
 - Confermare la modalità B per ora, o autorizzare una revisione verso la modalità A dopo la risposta di Agenas.
+
+## 8. Livelli di verifica, badge e declassamento (task 2.4)
+
+### 8.1 I tre livelli (`livelloVerifica`)
+
+| Livello | Cosa significa | Chi lo mette e come |
+|---|---|---|
+| `agenas` | La scheda viene dalla Ricerca Eventi Agenas. Nessun controllo sulla pagina del provider. | Yuri, dall'istantanea salvata a mano (modalità B). |
+| `provider` | La scheda è stata controllata sulla pagina ufficiale del provider: crediti, destinatari, scadenza, gratuità, posti. | Yuri, aprendo la pagina del corso. È il livello di tutto il catalogo oggi (32 corsi). |
+| `iscrivibile` | Oltre al livello `provider`: si è verificato a mano che il corso si può davvero iscrivere, gratis, sulla piattaforma (pagina di iscrizione raggiungibile, nessun pagamento richiesto, iscrizioni aperte). | Yuri, a mano, con data. Oggi nessun corso è a questo livello. |
+
+Il livello è in ordine di forza: `agenas` < `provider` < `iscrivibile`. Non si sale di livello dalla pipeline: solo Yuri, a mano.
+
+### 8.2 Regola del badge
+
+- Il badge **"Verificato il <data>"** si mostra solo per i corsi con `livelloVerifica: "iscrivibile"` e `verificatoIl` entro **30 giorni** dalla data di oggi.
+- **Differenza da segnalare:** l'app usa oggi **90 giorni** come soglia di recentenza. La regola scritta qui è più stretta. Decide Yuri se allineare l'app a 30 giorni o tenere 90 e cambiare questa regola. Finché non lo decide, `controlla.mjs` mostra entrambe le colonne (sezione 4 del report).
+- Un corso `provider` o `agenas` non riceve mai il badge, anche con `verificatoIl` recente.
+
+### 8.3 Declassamento (regola scritta, non automatizzata)
+
+Il catalogo non ha un campo costo, quindi nessuno script se ne accorge: lo scopre Yuri, aprendo i link.
+
+Quando un corso `iscrivibile` non è più verificabile come iscrivibile (per esempio la pagina chiede un pagamento, l'iscrizione è chiusa, la piattaforma è cambiata):
+
+1. impostare `livelloVerifica` da `iscrivibile` ad `agenas`;
+2. impostare `verificatoIl` alla data del controllo che ha portato alla scoperta;
+3. aggiornare `controllato` del catalogo alla stessa data;
+4. eseguire `node valida.mjs catalogo.json` e `node pipeline/controlla.mjs`.
+
+**Attenzione (decisione di Yuri):** il declassamento a `agenas` non rende accettabile un corso a pagamento. Il catalogo contiene solo corsi gratuiti (filtro duro della pipeline, `pipeline/filtra.mjs`). Se la scheda dice che il corso costa, il corso **esce** dal catalogo, non viene solo declassato. Il passo 1 serve per i casi in cui non si riesce più a confermare l'iscrizione gratuita, ma la scheda non dice che si paga. Se preferisci un livello "escluso" o una regola diversa, va deciso prima di automatizzare qualcosa.
+
+## 9. Controlli periodici: `pipeline/controlla.mjs`
+
+Legge solo `catalogo.json`. Nessuna richiesta di rete: i link non vengono aperti. Non copia testi dei provider nel report (solo id, ente, date, crediti, link e livelli).
+
+Uso: `node pipeline/controlla.mjs` (scrive `pipeline/controlli/report.md`, ignorato da git). Opzioni: `--catalogo FILE`, `--oggi AAAA-MM-GG`, `--out FILE`.
+
+Esce con **1 solo per errori di dato** (link non https o con dominio non valido, date non valide, `fonteUrl` non valido). Scadenze e avvisi non fanno fallire il comando.
+
+| Controllo | Esito | Soglia / regola |
+|---|---|---|
+| Link https con dominio valido | ERRORE | come `valida.mjs` |
+| Link ripetuti fra corsi diversi | AVVISO | stesso link (senza https) su più corsi |
+| Link presenti anche in `fonteUrl` | AVVISO | il link di un corso compare come `fonteUrl` di uno stesso (o di un altro) corso. Interpretazione nostra. |
+| Corsi scaduti ancora in catalogo | AVVISO | `scadenza` prima di oggi |
+| Corsi che scadono entro 30 giorni | AVVISO | `scadenza` tra oggi e oggi+30 |
+| `scadenzaIscrizione` passata | AVVISO | prima di oggi |
+| `verificatoIl` più vecchio di 180 giorni | AVVISO | |
+| `verificatoIl` assente | AVVISO | il controllo non usa `controllato` al posto della data del corso |
+| Corsi `iscrivibile`: badge | informazione | colonne per la regola a 30 giorni e per la soglia app a 90 |
+| Matrice di copertura per professione | AVVISO se sotto soglia | vedi sotto |
+
+**Link da aprire a mano:** il report elenca i link dei corsi aperti oggi. La pipeline non sa se un link è vivo: questa verifica è sempre manuale.
+
+**Matrice di copertura.** Per ogni professione dell'elenco di `valida.mjs`: corsi aperti (già iniziati e non scaduti), di cui `iscrivibile`, quanti con scadenza oltre 60 giorni, somma dei crediti dei corsi aperti. Soglie scelte da noi, da confermare:
+- minimo: **8** corsi aperti e iscrivibili;
+- obiettivo: **12** corsi iscrivibili;
+- minimo crediti: **50** (somma dei crediti dei corsi aperti).
+
+"Sotto soglia" = meno di 8 iscrivibili o meno di 50 crediti. Il report scrive `SOTTO SOGLIA`, oppure `sotto obiettivo (12)` se il minimo è raggiunto ma non l'obiettivo.
+
+**Stato al 11/12/2026:** 0 corsi `iscrivibile` su 32. Tutte le 22 professioni risultano sotto soglia. È il risultato corretto, non un errore del controllo: il catalogo è al livello `provider`.
+
+**Scelte fatte dove le regole non erano esplicite**
+- "Corso aperto" = `apertura` (se c'è) già passata e `scadenza` non passata.
+- Per la somma dei crediti si contano solo i corsi aperti. Se Yuri intende "elencati" in senso largo (anche gli scaduti o non ancora aperti), va cambiato.
+- Le soglie 8, 12, 50, 180 e 30 sono scelte nostre. Il file le tiene in `SOGLIE` in `pipeline/controlla.mjs`.
+
+## 10. Revisione umana e pubblicazione
+
+Nessun merge automatico. Nessuna pubblicazione dalla pipeline. Il processo:
+
+1. **Yuri guarda solo le eccezioni.** Non rilegge tutto il catalogo. Le eccezioni sono: corsi nuovi, corsi cambiati (crediti, date), link da aprire, corsi sospetti (coda di revisione della pipeline), corsi in scadenza entro 30 giorni, avvisi di `controlla.mjs`.
+2. **Ogni modifica passa da `valida.mjs`.** Se la validazione fallisce, non si pubblica: l'app resta sull'ultimo catalogo buono che ha già, come dice `README.md` per il formato 2. La stessa verifica gira in GitHub Actions a ogni modifica.
+3. **Il branch e la PR li fa Yuri.** La pipeline produce `pipeline/proposta/` e il report. Yuri copia a mano il catalogo, aggiorna `controllato` e apre la PR.
+4. **I controlli periodici** (`controlla.mjs`) si lanciano a mano, quando Yuri vuole. Il workflow `.github/workflows/catalogo.yml` li esegue solo con `workflow_dispatch`.
+5. **Un corso può restare nel catalogo solo se è gratuito.** Chi scopre che costa, lo toglie (sezione 8.3).
+
+Il formato 2 non va attivato in pubblicazione finché l'app che lo legge non è uscita (vedi `README.md`).
+
+## 11. Semina iniziale
+
+Obiettivo: prima il **nucleo multi-professione** (40-60 corsi, cioè corsi con `perTutti: true` o con più professioni), poi le **professioni di lancio**.
+
+Fonti istituzionali da inserire **a mano** (nessuna fonte viene interrogata dalla pipeline):
+
+- **EDUISS / ISS** (eduiss.it): corsi FAD dell'Istituto Superiore di Sanità.
+- **FadInMed / FNOMCeO** (portale FNOMCeO e piattaforma FadInMed): corsi per medici e odontoiatri.
+- **FOFI** (fadfofi.com): corsi per farmacisti, da segnalare tramite le circolari degli Ordini.
+
+Regole della semina:
+- ogni corso entra con `livelloVerifica: "provider"` (aperta la pagina del corso), oppure `agenas` se la scheda è solo quella di Agenas;
+- `iscrivibile` solo dopo la verifica a mano dell'iscrizione, con `verificatoIl` alla data;
+- niente corsi senza link https o senza scadenza;
+- nessun testo copiato dal programma del provider: solo dati di fatto.
+
+**Professioni di lancio: da decidere da Yuri.** Non sono definite nel repository. La matrice di `controlla.mjs` mostra per ogni professione quanti corsi aperti e iscrivibili ci sono, e può guidare la scelta.
+
+## 12. Punti che richiedono la decisione di Yuri (task 2.4)
+
+- Allineare la soglia del badge: 30 giorni (regola scritta) o 90 giorni (app oggi).
+- Declassamento e costo: confermare che un corso a pagamento esce dal catalogo, oppure introdurre un livello "escluso".
+- Soglie della matrice (8, 12, 50 crediti) e la scelta "corso aperto" per i crediti.
+- Quali professioni sono "di lancio" per la semina.
+- Se `fonteUrl` deve essere obbligatorio per i corsi `iscrivibile`.
+- Il corso `migranti` è scaduto il 09/12/2026 ma è ancora nel catalogo: da togliere (segnalato da `valida.mjs` e `controlla.mjs`).

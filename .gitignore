@@ -6,3 +6,4 @@ pipeline/snapshot/*
 pipeline/proposta*/
 # Ultime impronte accettate (stato locale della pipeline)
 pipeline/stato/
+pipeline/controlli/
