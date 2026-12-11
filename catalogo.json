@@ -1,6 +1,6 @@
 {
   "formato": 2,
-  "controllato": "2026-12-10",
+  "controllato": "2026-12-11",
   "corsi": [
     {
       "id": "cure-palliative",
@@ -11,14 +11,15 @@
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=702",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "dieta-mediterranea",
       "titolo": "Linee guida Dieta Mediterranea",
       "ente": "Istituto Superiore di Sanità",
       "crediti": 16,
-      "scadenza": "2027-02-18",
+      "scadenza": "2027-02-25",
       "destinatari": "Medici, infermieri, dietisti, biologi, psicologi, farmacisti",
       "perTutti": false,
       "professioni": [
@@ -31,7 +32,9 @@
         "Psicologo"
       ],
       "link": "https://www.eduiss.it/course/view.php?id=711",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11",
+      "scadenzaIscrizione": "2027-02-18"
     },
     {
       "id": "rete-digitale",
@@ -50,7 +53,8 @@
         "Logopedista"
       ],
       "link": "https://www.eduiss.it/course/view.php?id=704",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "sicurezza-ospedale",
@@ -61,7 +65,8 @@
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
       "link": "https://opbgfad.accmed.org/course/info.php?id=506",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "violenza-operatori",
@@ -76,21 +81,24 @@
         "Infermiere pediatrico"
       ],
       "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/prevenire-riconoscere-e-disinnescare-laggressivita-e-la-violenza-contro-gli-operatori-della-salute-2/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "vaccini-farmacia",
       "titolo": "Vaccini antinfluenzale e anti Covid-19 in farmacia",
       "ente": "Istituto Superiore di Sanità",
       "crediti": 20.8,
-      "scadenza": "2027-09-24",
+      "scadenza": "2027-10-01",
       "destinatari": "Farmacisti che non hanno seguito le edizioni precedenti",
       "perTutti": false,
       "professioni": [
         "Farmacista"
       ],
       "link": "https://www.eduiss.it/course/view.php?id=715",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11",
+      "scadenzaIscrizione": "2027-09-24"
     },
     {
       "id": "cure-primarie",
@@ -105,52 +113,61 @@
         "Medico chirurgo"
       ],
       "link": "https://www.spazioiris.it/project/lapproccio-community-based-per-lo-sviluppo-delle-cure-primarie-nel-riassetto-del-servizio-sanitario/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "ica-rsa-management",
       "titolo": "Infezioni correlate all'assistenza nelle RSA: management e direzione strategica",
       "ente": "Istituto Superiore di Sanità",
       "crediti": 20.8,
-      "scadenza": "2027-02-18",
+      "scadenza": "2027-02-25",
       "destinatari": "Tutte le professioni sanitarie, soprattutto risk manager e dirigenti delle RSA",
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=685",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11",
+      "scadenzaIscrizione": "2027-02-18"
     },
     {
       "id": "ica-rsa-buone-pratiche",
       "titolo": "Infezioni correlate all'assistenza: buone pratiche nelle RSA",
       "ente": "Istituto Superiore di Sanità",
       "crediti": 20.8,
-      "scadenza": "2027-02-15",
+      "scadenza": "2027-02-22",
       "destinatari": "Tutte le professioni sanitarie, soprattutto operatori e OSS delle RSA",
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=686",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11",
+      "scadenzaIscrizione": "2027-02-15"
     },
     {
       "id": "fentanyl",
       "titolo": "Fentanyl e oppioidi sintetici: gestione clinica, rischi e strategie di intervento",
       "ente": "Istituto Superiore di Sanità",
       "crediti": 16,
-      "scadenza": "2027-05-17",
+      "scadenza": "2027-05-24",
       "destinatari": "Tutte le professioni sanitarie, in particolare emergenza-urgenza",
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=694",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11",
+      "scadenzaIscrizione": "2027-05-17"
     },
     {
       "id": "revisioni-sistematiche",
       "titolo": "La conduzione di revisioni sistematiche per sviluppare raccomandazioni",
       "ente": "Istituto Superiore di Sanità",
       "crediti": 16,
-      "scadenza": "2027-05-27",
+      "scadenza": "2027-06-03",
       "apertura": "2026-12-02",
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=713",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11",
+      "scadenzaIscrizione": "2027-05-27"
     },
     {
       "id": "ia-medicina",
@@ -161,7 +178,8 @@
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
       "link": "https://fad.accmed.org/course/info.php?id=2099",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "dirigente-sicurezza",
@@ -173,7 +191,8 @@
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
       "link": "https://opbgfad.accmed.org/course/info.php?id=507",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "nutrizione-pediatrica",
@@ -184,7 +203,8 @@
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
       "link": "https://opbgfad.accmed.org/course/info.php?id=504",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "deontologia-medica",
@@ -199,7 +219,8 @@
         "Odontoiatra"
       ],
       "link": "https://portale.fnomceo.it/il-codice-di-deontologia-medica/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "terapie-orali-oncologia",
@@ -213,7 +234,8 @@
         "Infermiere"
       ],
       "link": "https://fad.accmed.org/course/info.php?id=2179",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "responsabilita-ctu",
@@ -238,7 +260,8 @@
         "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro"
       ],
       "link": "https://www.tsrm-pstrp.org/index.php/fad-per-i-professionisti-sanitari-con-ruolo-di-ctu-periti-e-ctp/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "farmacisti-mimosa",
@@ -252,7 +275,8 @@
         "Farmacista"
       ],
       "link": "https://fadfofi.com/la-rete-dei-farmacisti-a-supporto-delle-donne-vittime-di-violenza-progetto-mimosa/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "telemedicina-farmacia",
@@ -266,7 +290,8 @@
         "Farmacista"
       ],
       "link": "https://fadfofi.com/servizi-di-telemedicina-in-farmacia-ecg-holter-cardiaco-holter-pressorio-autospirometria/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "psicologia-perinatale",
@@ -295,7 +320,8 @@
         "Odontoiatra"
       ],
       "link": "https://portale.fnomceo.it/choosing-wisely-italy-uno-strumento-per-migliorare-lappropriatezza-e-la-qualita-delle-cure/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "pad-violenza",
@@ -310,7 +336,8 @@
         "Odontoiatra"
       ],
       "link": "https://portale.fnomceo.it/pad-prevention-attention-de-escalation/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "radioprotezione",
@@ -325,7 +352,8 @@
         "Odontoiatra"
       ],
       "link": "https://portale.fnomceo.it/la-radioprotezione/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "certificato-disabilita",
@@ -339,7 +367,8 @@
         "Medico chirurgo"
       ],
       "link": "https://portale.fnomceo.it/la-riforma-sulla-disabilita-il-certificato-medico-introduttivo-2/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "riflessioni-psiche",
@@ -395,7 +424,8 @@
         "Farmacista"
       ],
       "link": "https://fadfofi.com/farmacista-aspetti-normativi-e-pratico-operativi-per-il-tirocinio-e-per-lesercizio-della-professione/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "tumori-desmoidi",
@@ -410,7 +440,8 @@
         "Farmacista"
       ],
       "link": "https://fad.accmed.org/course/info.php?id=2199",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "arbovirosi",
@@ -431,7 +462,8 @@
         "Assistente sanitario"
       ],
       "link": "https://catalogoformazione.inmi.it/corsi/arbovirosi-in-italia-sfide-cliniche-e-di-sanit-pubblica-tra-patogeni-importati-e-circolazione-autoctona",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "opinabili-certezze",
@@ -446,7 +478,8 @@
         "Infermiere pediatrico"
       ],
       "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/opinabili-certezze/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "farmacista-industria-farmaceutica",
@@ -460,7 +493,8 @@
         "Farmacista"
       ],
       "link": "https://fadfofi.com/il-farmacista-nellindustria-farmaceutica-ruoli-competenze-funzioni-e-responsabilita-in-un-settore-ad-alta-complessita-regolatoria-e-scientifica/",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "progetto-ascoltami",
