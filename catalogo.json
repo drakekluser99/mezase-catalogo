@@ -305,7 +305,8 @@
         "Psicologo"
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=43",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "choosing-wisely",
@@ -382,7 +383,8 @@
         "Psicologo"
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=10",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     },
     {
       "id": "adolescenti-disagio",
@@ -396,7 +398,9 @@
       "professioni": [
         "Psicologo"
       ],
-      "link": "https://corsi.fadpsy.com/course/view.php?id=39"
+      "link": "https://corsi.fadpsy.com/course/view.php?id=39",
+      "verificatoIl": "2026-12-11",
+      "livelloVerifica": "provider"
     },
     {
       "id": "malattia-cronica-psicologia",
@@ -410,7 +414,9 @@
       "professioni": [
         "Psicologo"
       ],
-      "link": "https://corsi.fadpsy.com/course/view.php?id=40"
+      "link": "https://corsi.fadpsy.com/course/view.php?id=40",
+      "verificatoIl": "2026-12-11",
+      "livelloVerifica": "provider"
     },
     {
       "id": "farmacista-normativa",
@@ -508,7 +514,57 @@
         "Psicologo"
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=41",
-      "livelloVerifica": "provider"
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
+    },
+    {
+      "id": "think-hadrom-neuro-oncology",
+      "titolo": "THINK HADROM. Neuro-oncology",
+      "ente": "Accademia Nazionale di Medicina (AccMED)",
+      "crediti": 5,
+      "scadenza": "2027-05-28",
+      "destinatari": "Biologi, fisici sanitari, tecnici sanitari di radiologia medica (e alcuni medici specialisti)",
+      "perTutti": false,
+      "professioni": [
+        "Biologo",
+        "Fisico",
+        "Tecnico sanitario di radiologia medica"
+      ],
+      "link": "https://fad.accmed.org/course/info.php?id=2144",
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
+    },
+    {
+      "id": "think-hadrom-sinonasal",
+      "titolo": "THINK HADROM. Sinonasal Cancers",
+      "ente": "Accademia Nazionale di Medicina (AccMED)",
+      "crediti": 6,
+      "scadenza": "2027-05-28",
+      "destinatari": "Biologi, fisici sanitari, tecnici sanitari di radiologia medica (e alcuni medici specialisti)",
+      "perTutti": false,
+      "professioni": [
+        "Biologo",
+        "Fisico",
+        "Tecnico sanitario di radiologia medica"
+      ],
+      "link": "https://fad.accmed.org/course/info.php?id=2145",
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
+    },
+    {
+      "id": "codice-deontologico-logopedista",
+      "titolo": "Il nuovo Codice Deontologico del Logopedista: si cura la Persona",
+      "ente": "FNO TSRM e PSTRP (LabAcademy)",
+      "crediti": 40,
+      "scadenza": "2027-09-15",
+      "destinatari": "Logopedisti",
+      "perTutti": false,
+      "professioni": [
+        "Logopedista"
+      ],
+      "link": "https://lab.academy/prodotto/il-nuovo-codice-deontologico-del-logopedista/",
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     }
   ]
 }
