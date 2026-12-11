@@ -565,6 +565,21 @@
       "link": "https://lab.academy/prodotto/il-nuovo-codice-deontologico-del-logopedista/",
       "livelloVerifica": "provider",
       "verificatoIl": "2026-12-11"
+    },
+    {
+      "id": "promuovere-sicurezza-lavoro-psicologia",
+      "titolo": "Promuovere la sicurezza sul lavoro con la psicologia: competenze, strumenti e interventi",
+      "ente": "CNOP (FADPSY)",
+      "crediti": 5,
+      "scadenza": "2027-01-14",
+      "destinatari": "Psicologi iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo"
+      ],
+      "link": "https://corsi.fadpsy.com/course/view.php?id=6",
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-11"
     }
   ]
 }
