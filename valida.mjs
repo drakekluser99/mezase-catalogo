@@ -19,9 +19,17 @@ const PROFESSIONI = new Set([
   'Osteopata',
   'Altra professione sanitaria',
 ]);
-const FORMATO = 1;
+// Formati accettati: l'app oggi legge solo il 1; il 2 è la transizione (vedi README.md)
+const FORMATI = [1, 2];
 const DATA = /^\d{4}-\d{2}-\d{2}$/;
-const CAMPI = new Set(['id', 'titolo', 'ente', 'crediti', 'scadenza', 'apertura', 'destinatari', 'perTutti', 'professioni', 'link']);
+// Campi del formato 1 (gli unici che l'app legge oggi)
+const CAMPI_F1 = new Set(['id', 'titolo', 'ente', 'crediti', 'scadenza', 'apertura', 'destinatari', 'perTutti', 'professioni', 'link']);
+// Formato 2: stessi campi più questi, tutti opzionali
+const CAMPI_F2 = new Set([...CAMPI_F1, 'modalita', 'providerId', 'eventoId', 'scadenzaIscrizione', 'durataOre', 'requisiti',
+  'postiLimitati', 'livelloVerifica', 'verificatoIl', 'argomenti', 'fonteUrl', 'riassunto']);
+const MODALITA = new Set(['fad-asincrona', 'fad-sincrona', 'blended']);
+const LIVELLI = new Set(['agenas', 'provider', 'iscrivibile']);
+const ID_CODICE = /^[A-Za-z0-9._-]{1,60}$/;
 
 const file = process.argv[2] ?? 'catalogo.json';
 const errori = [];
@@ -35,20 +43,29 @@ try {
 }
 
 const testo = (v, max = 300) => typeof v === 'string' && v.trim() !== '' && v.length <= max;
+const httpsValido = (s) => {
+  try {
+    const url = new URL(s);
+    return url.protocol === 'https:' && url.hostname.includes('.') && !url.username && !url.password && s.length <= 500;
+  } catch {
+    return false;
+  }
+};
 const dataVera = (t) => DATA.test(t) && !Number.isNaN(new Date(t + 'T00:00:00Z').getTime()) && new Date(t + 'T00:00:00Z').toISOString().startsWith(t);
 const oggi = new Date().toISOString().slice(0, 10);
 
-if (dati.formato !== FORMATO) errori.push(`formato deve essere ${FORMATO}`);
+if (!FORMATI.includes(dati.formato)) errori.push('formato deve essere 1 o 2');
 if (typeof dati.controllato !== 'string' || !dataVera(dati.controllato)) errori.push('controllato deve essere una data AAAA-MM-GG');
 else if (dati.controllato > oggi) errori.push(`controllato (${dati.controllato}) è nel futuro`);
 if (!Array.isArray(dati.corsi)) errori.push('corsi deve essere un elenco');
 
 const ids = new Set();
+const campi = dati.formato === 1 ? CAMPI_F1 : CAMPI_F2;
 for (const [i, c] of (Array.isArray(dati.corsi) ? dati.corsi : []).entries()) {
   const dove = `corso ${i + 1} (${c?.id ?? '?'})`;
   const e = (m) => errori.push(`${dove}: ${m}`);
   if (typeof c !== 'object' || c === null) { e('non è un oggetto'); continue; }
-  for (const k of Object.keys(c)) if (!CAMPI.has(k)) e(`campo sconosciuto "${k}"`);
+  for (const k of Object.keys(c)) if (!campi.has(k)) e(`campo sconosciuto "${k}"`);
   if (!testo(c.id, 60) || !/^[a-z0-9-]+$/.test(c.id)) e('id mancante o non in minuscolo-con-trattini');
   else if (ids.has(c.id)) e('id doppio'); else ids.add(c.id);
   if (!testo(c.titolo)) e('titolo mancante');
@@ -64,12 +81,30 @@ for (const [i, c] of (Array.isArray(dati.corsi) ? dati.corsi : []).entries()) {
     if (!Array.isArray(c.professioni) || c.professioni.length === 0) e('professioni deve essere un elenco non vuoto');
     else for (const p of c.professioni) if (!PROFESSIONI.has(p)) e(`professione sconosciuta "${p}"`);
   }
-  let linkOk = false;
-  try {
-    const url = new URL(c.link);
-    linkOk = url.protocol === 'https:' && url.hostname.includes('.') && !url.username && !url.password && c.link.length <= 500;
-  } catch {}
-  if (!linkOk) e('link deve essere un indirizzo https:// valido (come lo accetta l\'app)');
+  if (!httpsValido(c.link)) e('link deve essere un indirizzo https:// valido (come lo accetta l\'app)');
+  if (dati.formato === 2) {
+    if (c.modalita !== undefined && !MODALITA.has(c.modalita)) e(`modalita sconosciuta \"${c.modalita}\"`);
+    if (c.providerId !== undefined && (typeof c.providerId !== 'string' || !ID_CODICE.test(c.providerId))) e('providerId non valido (lettere, cifre, - . _)');
+    if (c.eventoId !== undefined && (typeof c.eventoId !== 'string' || !ID_CODICE.test(c.eventoId))) e('eventoId non valido (lettere, cifre, - . _)');
+    if (c.scadenzaIscrizione !== undefined) {
+      if (typeof c.scadenzaIscrizione !== 'string' || !dataVera(c.scadenzaIscrizione)) e('scadenzaIscrizione deve essere una data AAAA-MM-GG');
+      else {
+        if (typeof c.scadenza === 'string' && c.scadenzaIscrizione > c.scadenza) e('scadenzaIscrizione dopo la scadenza del corso');
+        if (c.apertura && c.scadenzaIscrizione < c.apertura) e('scadenzaIscrizione prima dell\'apertura');
+      }
+    }
+    if (c.durataOre !== undefined && (typeof c.durataOre !== 'number' || !Number.isFinite(c.durataOre) || c.durataOre <= 0)) e('durataOre deve essere un numero maggiore di zero');
+    if (c.requisiti !== undefined && !testo(c.requisiti, 500)) e('requisiti deve essere un testo (max 500 caratteri)');
+    if (c.postiLimitati !== undefined && typeof c.postiLimitati !== 'boolean') e('postiLimitati deve essere true o false');
+    if (c.livelloVerifica !== undefined && !LIVELLI.has(c.livelloVerifica)) e(`livelloVerifica sconosciuto \"${c.livelloVerifica}\" (ammessi: agenas, provider, iscrivibile)`);
+    if (c.verificatoIl !== undefined) {
+      if (typeof c.verificatoIl !== 'string' || !dataVera(c.verificatoIl)) e('verificatoIl deve essere una data AAAA-MM-GG');
+      else if (c.verificatoIl > oggi) e(`verificatoIl (${c.verificatoIl}) è nel futuro`);
+    }
+    if (c.argomenti !== undefined && (!Array.isArray(c.argomenti) || c.argomenti.length === 0 || c.argomenti.length > 20 || !c.argomenti.every((a) => testo(a, 120)))) e('argomenti deve essere un elenco di 1-20 testi');
+    if (c.fonteUrl !== undefined && !httpsValido(c.fonteUrl)) e('fonteUrl deve essere un indirizzo https:// valido');
+    if (c.riassunto !== undefined && !testo(c.riassunto, 300)) e('riassunto deve essere un testo (max 300 caratteri)');
+  }
   if (typeof c.scadenza === 'string' && c.scadenza < oggi) avvisi.push(`${dove}: già scaduto il ${c.scadenza} (l'app lo nasconde; si può togliere)`);
 }
 const validi = Array.isArray(dati.corsi) ? dati.corsi.length : 0;

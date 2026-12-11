@@ -1,5 +1,5 @@
 {
-  "formato": 1,
+  "formato": 2,
   "controllato": "2026-12-10",
   "corsi": [
     {
@@ -10,7 +10,9 @@
       "scadenza": "2027-09-02",
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
-      "link": "https://www.eduiss.it/course/view.php?id=702"
+      "link": "https://www.eduiss.it/course/view.php?id=702",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "dieta-mediterranea",
@@ -29,7 +31,9 @@
         "Infermiere pediatrico",
         "Psicologo"
       ],
-      "link": "https://www.eduiss.it/course/view.php?id=711"
+      "link": "https://www.eduiss.it/course/view.php?id=711",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "rete-digitale",
@@ -47,7 +51,9 @@
         "Infermiere pediatrico",
         "Logopedista"
       ],
-      "link": "https://www.eduiss.it/course/view.php?id=704"
+      "link": "https://www.eduiss.it/course/view.php?id=704",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "sicurezza-ospedale",
@@ -57,7 +63,9 @@
       "scadenza": "2027-03-30",
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
-      "link": "https://opbgfad.accmed.org/course/info.php?id=506"
+      "link": "https://opbgfad.accmed.org/course/info.php?id=506",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "violenza-operatori",
@@ -71,7 +79,9 @@
         "Infermiere",
         "Infermiere pediatrico"
       ],
-      "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/prevenire-riconoscere-e-disinnescare-laggressivita-e-la-violenza-contro-gli-operatori-della-salute-2/"
+      "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/prevenire-riconoscere-e-disinnescare-laggressivita-e-la-violenza-contro-gli-operatori-della-salute-2/",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "vaccini-farmacia",
@@ -84,7 +94,9 @@
       "professioni": [
         "Farmacista"
       ],
-      "link": "https://www.eduiss.it/course/view.php?id=715"
+      "link": "https://www.eduiss.it/course/view.php?id=715",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "cure-primarie",
@@ -98,7 +110,8 @@
         "Psicologo",
         "Medico chirurgo"
       ],
-      "link": "https://www.spazioiris.it/project/lapproccio-community-based-per-lo-sviluppo-delle-cure-primarie-nel-riassetto-del-servizio-sanitario/"
+      "link": "https://www.spazioiris.it/project/lapproccio-community-based-per-lo-sviluppo-delle-cure-primarie-nel-riassetto-del-servizio-sanitario/",
+      "livelloVerifica": "provider"
     },
     {
       "id": "ica-rsa-management",
@@ -108,7 +121,9 @@
       "scadenza": "2027-02-18",
       "destinatari": "Tutte le professioni sanitarie, soprattutto risk manager e dirigenti delle RSA",
       "perTutti": true,
-      "link": "https://www.eduiss.it/course/view.php?id=685"
+      "link": "https://www.eduiss.it/course/view.php?id=685",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "ica-rsa-buone-pratiche",
@@ -118,7 +133,9 @@
       "scadenza": "2027-02-15",
       "destinatari": "Tutte le professioni sanitarie, soprattutto operatori e OSS delle RSA",
       "perTutti": true,
-      "link": "https://www.eduiss.it/course/view.php?id=686"
+      "link": "https://www.eduiss.it/course/view.php?id=686",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "fentanyl",
@@ -128,7 +145,9 @@
       "scadenza": "2027-05-17",
       "destinatari": "Tutte le professioni sanitarie, in particolare emergenza-urgenza",
       "perTutti": true,
-      "link": "https://www.eduiss.it/course/view.php?id=694"
+      "link": "https://www.eduiss.it/course/view.php?id=694",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "revisioni-sistematiche",
@@ -139,7 +158,9 @@
       "apertura": "2026-12-02",
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
-      "link": "https://www.eduiss.it/course/view.php?id=713"
+      "link": "https://www.eduiss.it/course/view.php?id=713",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "ia-medicina",
@@ -149,7 +170,9 @@
       "scadenza": "2027-03-30",
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
-      "link": "https://fad.accmed.org/course/info.php?id=2099"
+      "link": "https://fad.accmed.org/course/info.php?id=2099",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "dirigente-sicurezza",
@@ -160,7 +183,9 @@
       "apertura": "2026-12-01",
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
-      "link": "https://opbgfad.accmed.org/course/info.php?id=507"
+      "link": "https://opbgfad.accmed.org/course/info.php?id=507",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "nutrizione-pediatrica",
@@ -170,7 +195,9 @@
       "scadenza": "2026-12-31",
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
-      "link": "https://opbgfad.accmed.org/course/info.php?id=504"
+      "link": "https://opbgfad.accmed.org/course/info.php?id=504",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "deontologia-medica",
@@ -184,7 +211,8 @@
         "Medico chirurgo",
         "Odontoiatra"
       ],
-      "link": "https://portale.fnomceo.it/il-codice-di-deontologia-medica/"
+      "link": "https://portale.fnomceo.it/il-codice-di-deontologia-medica/",
+      "livelloVerifica": "provider"
     },
     {
       "id": "terapie-orali-oncologia",
@@ -197,7 +225,9 @@
       "professioni": [
         "Infermiere"
       ],
-      "link": "https://fad.accmed.org/course/info.php?id=2179"
+      "link": "https://fad.accmed.org/course/info.php?id=2179",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "responsabilita-ctu",
@@ -221,7 +251,8 @@
         "Assistente sanitario",
         "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro"
       ],
-      "link": "https://www.tsrm-pstrp.org/index.php/fad-per-i-professionisti-sanitari-con-ruolo-di-ctu-periti-e-ctp/"
+      "link": "https://www.tsrm-pstrp.org/index.php/fad-per-i-professionisti-sanitari-con-ruolo-di-ctu-periti-e-ctp/",
+      "livelloVerifica": "provider"
     },
     {
       "id": "farmacisti-mimosa",
@@ -234,7 +265,9 @@
       "professioni": [
         "Farmacista"
       ],
-      "link": "https://fadfofi.com/la-rete-dei-farmacisti-a-supporto-delle-donne-vittime-di-violenza-progetto-mimosa/"
+      "link": "https://fadfofi.com/la-rete-dei-farmacisti-a-supporto-delle-donne-vittime-di-violenza-progetto-mimosa/",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "telemedicina-farmacia",
@@ -247,7 +280,9 @@
       "professioni": [
         "Farmacista"
       ],
-      "link": "https://fadfofi.com/servizi-di-telemedicina-in-farmacia-ecg-holter-cardiaco-holter-pressorio-autospirometria/"
+      "link": "https://fadfofi.com/servizi-di-telemedicina-in-farmacia-ecg-holter-cardiaco-holter-pressorio-autospirometria/",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "psicologia-perinatale",
@@ -260,7 +295,9 @@
       "professioni": [
         "Psicologo"
       ],
-      "link": "https://corsi.fadpsy.com/course/view.php?id=43"
+      "link": "https://corsi.fadpsy.com/course/view.php?id=43",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "choosing-wisely",
@@ -274,7 +311,8 @@
         "Medico chirurgo",
         "Odontoiatra"
       ],
-      "link": "https://portale.fnomceo.it/choosing-wisely-italy-uno-strumento-per-migliorare-lappropriatezza-e-la-qualita-delle-cure/"
+      "link": "https://portale.fnomceo.it/choosing-wisely-italy-uno-strumento-per-migliorare-lappropriatezza-e-la-qualita-delle-cure/",
+      "livelloVerifica": "provider"
     },
     {
       "id": "pad-violenza",
@@ -288,7 +326,8 @@
         "Medico chirurgo",
         "Odontoiatra"
       ],
-      "link": "https://portale.fnomceo.it/pad-prevention-attention-de-escalation/"
+      "link": "https://portale.fnomceo.it/pad-prevention-attention-de-escalation/",
+      "livelloVerifica": "provider"
     },
     {
       "id": "radioprotezione",
@@ -302,7 +341,8 @@
         "Medico chirurgo",
         "Odontoiatra"
       ],
-      "link": "https://portale.fnomceo.it/la-radioprotezione/"
+      "link": "https://portale.fnomceo.it/la-radioprotezione/",
+      "livelloVerifica": "provider"
     },
     {
       "id": "certificato-disabilita",
@@ -315,7 +355,8 @@
       "professioni": [
         "Medico chirurgo"
       ],
-      "link": "https://portale.fnomceo.it/la-riforma-sulla-disabilita-il-certificato-medico-introduttivo-2/"
+      "link": "https://portale.fnomceo.it/la-riforma-sulla-disabilita-il-certificato-medico-introduttivo-2/",
+      "livelloVerifica": "provider"
     },
     {
       "id": "riflessioni-psiche",
@@ -328,7 +369,8 @@
       "professioni": [
         "Psicologo"
       ],
-      "link": "https://corsi.fadpsy.com/course/view.php?id=10"
+      "link": "https://corsi.fadpsy.com/course/view.php?id=10",
+      "livelloVerifica": "provider"
     },
     {
       "id": "adolescenti-disagio",
@@ -369,7 +411,9 @@
       "professioni": [
         "Farmacista"
       ],
-      "link": "https://fadfofi.com/farmacista-aspetti-normativi-e-pratico-operativi-per-il-tirocinio-e-per-lesercizio-della-professione/"
+      "link": "https://fadfofi.com/farmacista-aspetti-normativi-e-pratico-operativi-per-il-tirocinio-e-per-lesercizio-della-professione/",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "tumori-desmoidi",
@@ -383,7 +427,9 @@
       "professioni": [
         "Farmacista"
       ],
-      "link": "https://fad.accmed.org/course/info.php?id=2199"
+      "link": "https://fad.accmed.org/course/info.php?id=2199",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "arbovirosi",
@@ -403,7 +449,8 @@
         "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro",
         "Assistente sanitario"
       ],
-      "link": "https://catalogoformazione.inmi.it/corsi/arbovirosi-in-italia-sfide-cliniche-e-di-sanit-pubblica-tra-patogeni-importati-e-circolazione-autoctona"
+      "link": "https://catalogoformazione.inmi.it/corsi/arbovirosi-in-italia-sfide-cliniche-e-di-sanit-pubblica-tra-patogeni-importati-e-circolazione-autoctona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "opinabili-certezze",
@@ -417,7 +464,9 @@
         "Infermiere",
         "Infermiere pediatrico"
       ],
-      "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/opinabili-certezze/"
+      "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/opinabili-certezze/",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "farmacista-industria-farmaceutica",
@@ -430,7 +479,9 @@
       "professioni": [
         "Farmacista"
       ],
-      "link": "https://fadfofi.com/il-farmacista-nellindustria-farmaceutica-ruoli-competenze-funzioni-e-responsabilita-in-un-settore-ad-alta-complessita-regolatoria-e-scientifica/"
+      "link": "https://fadfofi.com/il-farmacista-nellindustria-farmaceutica-ruoli-competenze-funzioni-e-responsabilita-in-un-settore-ad-alta-complessita-regolatoria-e-scientifica/",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     },
     {
       "id": "progetto-ascoltami",
@@ -443,7 +494,9 @@
       "professioni": [
         "Psicologo"
       ],
-      "link": "https://corsi.fadpsy.com/course/view.php?id=41"
+      "link": "https://corsi.fadpsy.com/course/view.php?id=41",
+      "modalita": "fad-asincrona",
+      "livelloVerifica": "provider"
     }
   ]
 }

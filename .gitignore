@@ -1,0 +1,9 @@
+# Istantanee locali di Agenas: restano sul computer di Yuri, non vanno pubblicate.
+# Eccezione: l'istantanea finta di prova, marcata come finta.
+pipeline/snapshot/*
+!pipeline/snapshot/esempio-finto.html
+# Output della pipeline: contengono dati derivati dalle istantanee reali, si guardano prima di usarli
+pipeline/proposta*/
+# Ultime impronte accettate (stato locale della pipeline)
+pipeline/stato/
+pipeline/controlli/
