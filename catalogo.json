@@ -1,6 +1,6 @@
 {
   "formato": 2,
-  "controllato": "2026-11-29",
+  "controllato": "2026-12-10",
   "corsi": [
     {
       "id": "cure-palliative",
@@ -11,18 +11,6 @@
       "destinatari": "Tutte le professioni sanitarie",
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=702",
-      "modalita": "fad-asincrona",
-      "livelloVerifica": "provider"
-    },
-    {
-      "id": "migranti",
-      "titolo": "Salute della popolazione migrante",
-      "ente": "Istituto Superiore di Sanità",
-      "crediti": 16,
-      "scadenza": "2026-12-09",
-      "destinatari": "Tutte le professioni sanitarie",
-      "perTutti": true,
-      "link": "https://www.eduiss.it/course/view.php?id=687",
       "modalita": "fad-asincrona",
       "livelloVerifica": "provider"
     },
@@ -252,16 +240,16 @@
       "professioni": [
         "Fisioterapista",
         "Logopedista",
-        "Ortottista",
+        "Ortottista–assistente di oftalmologia",
         "Podologo",
         "Terapista occupazionale",
         "Educatore professionale",
         "Dietista",
         "Igienista dentale",
-        "Tecnico di laboratorio biomedico",
-        "Tecnico di radiologia medica",
+        "Tecnico sanitario di laboratorio biomedico",
+        "Tecnico sanitario di radiologia medica",
         "Assistente sanitario",
-        "Tecnico della prevenzione"
+        "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro"
       ],
       "link": "https://www.tsrm-pstrp.org/index.php/fad-per-i-professionisti-sanitari-con-ruolo-di-ctu-periti-e-ctp/",
       "livelloVerifica": "provider"
@@ -381,8 +369,36 @@
       "professioni": [
         "Psicologo"
       ],
-      "link": "https://corsi.fadpsy.com/course/index.php?categoryid=1",
+      "link": "https://corsi.fadpsy.com/course/view.php?id=10",
       "livelloVerifica": "provider"
+    },
+    {
+      "id": "adolescenti-disagio",
+      "titolo": "Adolescenti e nuove forme di disagio",
+      "ente": "CNOP (FADPSY)",
+      "crediti": 4,
+      "scadenza": "2027-04-22",
+      "apertura": "2026-04-23",
+      "destinatari": "Psicologi iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo"
+      ],
+      "link": "https://corsi.fadpsy.com/course/view.php?id=39"
+    },
+    {
+      "id": "malattia-cronica-psicologia",
+      "titolo": "L'intervento psicologico per il benessere delle persone con malattia cronica",
+      "ente": "CNOP (FADPSY)",
+      "crediti": 6,
+      "scadenza": "2027-07-10",
+      "apertura": "2026-07-11",
+      "destinatari": "Psicologi iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo"
+      ],
+      "link": "https://corsi.fadpsy.com/course/view.php?id=40"
     },
     {
       "id": "farmacista-normativa",
@@ -429,8 +445,8 @@
         "Farmacista",
         "Veterinario",
         "Infermiere",
-        "Tecnico di laboratorio biomedico",
-        "Tecnico della prevenzione",
+        "Tecnico sanitario di laboratorio biomedico",
+        "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro",
         "Assistente sanitario"
       ],
       "link": "https://catalogoformazione.inmi.it/corsi/arbovirosi-in-italia-sfide-cliniche-e-di-sanit-pubblica-tra-patogeni-importati-e-circolazione-autoctona",

@@ -3,13 +3,20 @@
 // Esce con codice 1 se qualcosa non va: la GitHub Action blocca la pubblicazione.
 import { readFileSync } from 'node:fs';
 
-// Da tenere uguale a SETTORI_PROFESSIONI in src/constants/professioni.ts dell'app
+// Da tenere uguale all'elenco ufficiale dell'app (src/constants/professioni.ts, SETTORI_PROFESSIONI):
+// le 31 professioni sanitarie con obbligo ECM più il ripiego.
 const PROFESSIONI = new Set([
-  'Medico chirurgo', 'Odontoiatra', 'Farmacista', 'Veterinario', 'Psicologo', 'Biologo',
+  'Medico chirurgo', 'Odontoiatra', 'Farmacista', 'Veterinario', 'Psicologo', 'Biologo', 'Fisico', 'Chimico',
   'Infermiere', 'Infermiere pediatrico', 'Ostetrica/o',
-  'Fisioterapista', 'Logopedista', 'Ortottista', 'Podologo', 'Terapista occupazionale', 'Educatore professionale',
-  'Dietista', 'Igienista dentale', 'Tecnico di laboratorio biomedico', 'Tecnico di radiologia medica',
-  'Assistente sanitario', 'Tecnico della prevenzione',
+  'Fisioterapista', 'Logopedista', 'Ortottista–assistente di oftalmologia', 'Podologo',
+  'Terapista occupazionale', 'Terapista della neuro e psicomotricità dell’età evolutiva',
+  'Tecnico della riabilitazione psichiatrica', 'Educatore professionale',
+  'Dietista', 'Igienista dentale', 'Tecnico sanitario di laboratorio biomedico',
+  'Tecnico sanitario di radiologia medica', 'Tecnico audiometrista', 'Tecnico audioprotesista',
+  'Tecnico ortopedico', 'Tecnico di neurofisiopatologia',
+  'Tecnico della fisiopatologia cardiocircolatoria e perfusione cardiovascolare',
+  'Assistente sanitario', "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro",
+  'Osteopata',
   'Altra professione sanitaria',
 ]);
 // Formati accettati: l'app oggi legge solo il 1; il 2 è la transizione (vedi README.md)
