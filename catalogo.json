@@ -1,6 +1,6 @@
 {
   "formato": 2,
-  "controllato": "2026-12-13",
+  "controllato": "2026-12-16",
   "corsi": [
     {
       "id": "cure-palliative",
@@ -416,6 +416,22 @@
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=40",
       "verificatoIl": "2026-12-13",
+      "livelloVerifica": "provider"
+    },
+    {
+      "id": "promuovere-sicurezza-lavoro-psicologia",
+      "titolo": "Promuovere la sicurezza sul lavoro con la psicologia: competenze, strumenti e interventi",
+      "ente": "CNOP (FADPSY)",
+      "crediti": 5,
+      "scadenza": "2027-01-14",
+      "apertura": "2026-01-15",
+      "destinatari": "Psicologi iscritti all'Ordine",
+      "perTutti": false,
+      "professioni": [
+        "Psicologo"
+      ],
+      "link": "https://corsi.fadpsy.com/course/view.php?id=6",
+      "verificatoIl": "2026-12-16",
       "livelloVerifica": "provider"
     },
     {
