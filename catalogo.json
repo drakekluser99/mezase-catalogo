@@ -1,6 +1,6 @@
 {
   "formato": 2,
-  "controllato": "2026-12-16",
+  "controllato": "2026-12-17",
   "corsi": [
     {
       "id": "cure-palliative",
@@ -597,6 +597,21 @@
       "link": "https://lab.academy/prodotto/il-nuovo-codice-deontologico-del-logopedista/",
       "livelloVerifica": "provider",
       "verificatoIl": "2026-12-11"
+    },
+    {
+      "id": "sindrome-metabolica",
+      "titolo": "Sindrome metabolica: up to date 2026",
+      "ente": "DreamCom (Gruppo Dream)",
+      "crediti": 4.5,
+      "scadenza": "2028-01-07",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://www.dreamcom.it/corsi-elearning/metabolica2026_1/",
+      "modalita": "fad-asincrona",
+      "durataOre": 3,
+      "requisiti": "Iscrizione gratuita già aperta; i contenuti sono accessibili dall'8 gennaio 2027.",
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-17"
     }
   ]
 }
