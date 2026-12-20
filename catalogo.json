@@ -1,6 +1,6 @@
 {
   "formato": 2,
-  "controllato": "2026-12-17",
+  "controllato": "2026-12-20",
   "corsi": [
     {
       "id": "cure-palliative",
@@ -12,7 +12,7 @@
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=702",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "dieta-mediterranea",
@@ -33,7 +33,7 @@
       ],
       "link": "https://www.eduiss.it/course/view.php?id=711",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-11",
+      "verificatoIl": "2026-12-20",
       "scadenzaIscrizione": "2027-02-18"
     },
     {
@@ -50,11 +50,13 @@
         "Educatore professionale",
         "Infermiere",
         "Infermiere pediatrico",
-        "Logopedista"
+        "Logopedista",
+        "Tecnico della riabilitazione psichiatrica",
+        "Terapista della neuro e psicomotricità dell’età evolutiva"
       ],
       "link": "https://www.eduiss.it/course/view.php?id=704",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "sicurezza-ospedale",
@@ -66,14 +68,14 @@
       "perTutti": true,
       "link": "https://opbgfad.accmed.org/course/info.php?id=506",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "violenza-operatori",
       "titolo": "Prevenire l'aggressività e la violenza contro gli operatori della salute",
       "ente": "Fondazione Infermieri",
       "crediti": 39.6,
-      "scadenza": "2027-05-02",
+      "scadenza": "2027-06-02",
       "destinatari": "Infermieri e infermieri pediatrici",
       "perTutti": false,
       "professioni": [
@@ -82,7 +84,7 @@
       ],
       "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/prevenire-riconoscere-e-disinnescare-laggressivita-e-la-violenza-contro-gli-operatori-della-salute-2/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "vaccini-farmacia",
@@ -97,7 +99,7 @@
       ],
       "link": "https://www.eduiss.it/course/view.php?id=715",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-11",
+      "verificatoIl": "2026-12-20",
       "scadenzaIscrizione": "2027-09-24"
     },
     {
@@ -114,7 +116,7 @@
       ],
       "link": "https://www.spazioiris.it/project/lapproccio-community-based-per-lo-sviluppo-delle-cure-primarie-nel-riassetto-del-servizio-sanitario/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "ica-rsa-management",
@@ -126,7 +128,7 @@
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=685",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13",
+      "verificatoIl": "2026-12-20",
       "scadenzaIscrizione": "2027-02-18"
     },
     {
@@ -139,7 +141,7 @@
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=686",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13",
+      "verificatoIl": "2026-12-20",
       "scadenzaIscrizione": "2027-02-15"
     },
     {
@@ -152,7 +154,7 @@
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=694",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-11",
+      "verificatoIl": "2026-12-20",
       "scadenzaIscrizione": "2027-05-17"
     },
     {
@@ -166,7 +168,7 @@
       "perTutti": true,
       "link": "https://www.eduiss.it/course/view.php?id=713",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13",
+      "verificatoIl": "2026-12-20",
       "scadenzaIscrizione": "2027-05-27"
     },
     {
@@ -179,7 +181,7 @@
       "perTutti": true,
       "link": "https://fad.accmed.org/course/info.php?id=2099",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "dirigente-sicurezza",
@@ -192,7 +194,7 @@
       "perTutti": true,
       "link": "https://opbgfad.accmed.org/course/info.php?id=507",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-11"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "nutrizione-pediatrica",
@@ -204,7 +206,7 @@
       "perTutti": true,
       "link": "https://opbgfad.accmed.org/course/info.php?id=504",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-11"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "deontologia-medica",
@@ -220,7 +222,7 @@
       ],
       "link": "https://portale.fnomceo.it/il-codice-di-deontologia-medica/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "terapie-orali-oncologia",
@@ -235,7 +237,7 @@
       ],
       "link": "https://fad.accmed.org/course/info.php?id=2179",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "responsabilita-ctu",
@@ -261,7 +263,7 @@
       ],
       "link": "https://www.tsrm-pstrp.org/index.php/fad-per-i-professionisti-sanitari-con-ruolo-di-ctu-periti-e-ctp/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "farmacisti-mimosa",
@@ -276,7 +278,7 @@
       ],
       "link": "https://fadfofi.com/la-rete-dei-farmacisti-a-supporto-delle-donne-vittime-di-violenza-progetto-mimosa/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "telemedicina-farmacia",
@@ -291,7 +293,7 @@
       ],
       "link": "https://fadfofi.com/servizi-di-telemedicina-in-farmacia-ecg-holter-cardiaco-holter-pressorio-autospirometria/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "psicologia-perinatale",
@@ -306,7 +308,7 @@
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=43",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "choosing-wisely",
@@ -322,7 +324,7 @@
       ],
       "link": "https://portale.fnomceo.it/choosing-wisely-italy-uno-strumento-per-migliorare-lappropriatezza-e-la-qualita-delle-cure/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "pad-violenza",
@@ -338,7 +340,7 @@
       ],
       "link": "https://portale.fnomceo.it/pad-prevention-attention-de-escalation/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "radioprotezione",
@@ -354,7 +356,7 @@
       ],
       "link": "https://portale.fnomceo.it/la-radioprotezione/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "certificato-disabilita",
@@ -369,7 +371,7 @@
       ],
       "link": "https://portale.fnomceo.it/la-riforma-sulla-disabilita-il-certificato-medico-introduttivo-2/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "riflessioni-psiche",
@@ -384,7 +386,7 @@
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=10",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "adolescenti-disagio",
@@ -399,7 +401,7 @@
         "Psicologo"
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=39",
-      "verificatoIl": "2026-12-13",
+      "verificatoIl": "2026-12-20",
       "livelloVerifica": "provider"
     },
     {
@@ -415,7 +417,7 @@
         "Psicologo"
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=40",
-      "verificatoIl": "2026-12-13",
+      "verificatoIl": "2026-12-20",
       "livelloVerifica": "provider"
     },
     {
@@ -431,7 +433,7 @@
         "Psicologo"
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=6",
-      "verificatoIl": "2026-12-16",
+      "verificatoIl": "2026-12-20",
       "livelloVerifica": "provider"
     },
     {
@@ -447,7 +449,7 @@
       ],
       "link": "https://fadfofi.com/farmacista-aspetti-normativi-e-pratico-operativi-per-il-tirocinio-e-per-lesercizio-della-professione/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "tumori-desmoidi",
@@ -463,7 +465,7 @@
       ],
       "link": "https://fad.accmed.org/course/info.php?id=2199",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "arbovirosi",
@@ -485,7 +487,7 @@
       ],
       "link": "https://catalogoformazione.inmi.it/corsi/arbovirosi-in-italia-sfide-cliniche-e-di-sanit-pubblica-tra-patogeni-importati-e-circolazione-autoctona",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "opinabili-certezze",
@@ -501,7 +503,7 @@
       ],
       "link": "https://www.fondazioneinfermieri.it/corsi-a-distanza-fad/opinabili-certezze/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "farmacista-industria-farmaceutica",
@@ -516,7 +518,7 @@
       ],
       "link": "https://fadfofi.com/il-farmacista-nellindustria-farmaceutica-ruoli-competenze-funzioni-e-responsabilita-in-un-settore-ad-alta-complessita-regolatoria-e-scientifica/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "progetto-ascoltami",
@@ -531,7 +533,7 @@
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=41",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "nuovo-ruolo-tutor-psicologi",
@@ -547,7 +549,7 @@
       ],
       "link": "https://corsi.fadpsy.com/course/view.php?id=12",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-16"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "think-hadrom-neuro-oncology",
@@ -564,7 +566,7 @@
       ],
       "link": "https://fad.accmed.org/course/info.php?id=2144",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "think-hadrom-sinonasal",
@@ -581,7 +583,7 @@
       ],
       "link": "https://fad.accmed.org/course/info.php?id=2145",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-13"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "codice-deontologico-logopedista",
@@ -596,7 +598,7 @@
       ],
       "link": "https://lab.academy/prodotto/il-nuovo-codice-deontologico-del-logopedista/",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-11"
+      "verificatoIl": "2026-12-20"
     },
     {
       "id": "sindrome-metabolica",
@@ -611,7 +613,7 @@
       "durataOre": 3,
       "requisiti": "Iscrizione gratuita già aperta; i contenuti sono accessibili dall'8 gennaio 2027.",
       "livelloVerifica": "provider",
-      "verificatoIl": "2026-12-17"
+      "verificatoIl": "2026-12-20"
     }
   ]
 }
