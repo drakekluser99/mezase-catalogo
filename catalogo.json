@@ -614,6 +614,174 @@
       "requisiti": "Iscrizione gratuita già aperta; i contenuti sono accessibili dall'8 gennaio 2027.",
       "livelloVerifica": "provider",
       "verificatoIl": "2026-12-20"
+    },
+    {
+      "id": "tempo-come-risorsa",
+      "titolo": "Il tempo come risorsa: metodi e strumenti di time management per i professionisti sanitari",
+      "ente": "I.C.P. S.r.l. (provider ECM, piattaforma Smart ECM)",
+      "crediti": 20,
+      "scadenza": "2027-12-03",
+      "destinatari": "Professioni sanitarie non mediche: tutte le professioni tecniche, della riabilitazione e della prevenzione, più veterinari, psicologi, biologi, chimici, fisici, infermieri e ostetriche",
+      "perTutti": false,
+      "professioni": [
+        "Veterinario",
+        "Psicologo",
+        "Biologo",
+        "Chimico",
+        "Fisico",
+        "Assistente sanitario",
+        "Dietista",
+        "Educatore professionale",
+        "Fisioterapista",
+        "Igienista dentale",
+        "Infermiere",
+        "Infermiere pediatrico",
+        "Logopedista",
+        "Ortottista–assistente di oftalmologia",
+        "Ostetrica/o",
+        "Podologo",
+        "Tecnico audiometrista",
+        "Tecnico audioprotesista",
+        "Tecnico della fisiopatologia cardiocircolatoria e perfusione cardiovascolare",
+        "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro",
+        "Tecnico della riabilitazione psichiatrica",
+        "Tecnico di neurofisiopatologia",
+        "Tecnico ortopedico",
+        "Tecnico sanitario di radiologia medica",
+        "Tecnico sanitario di laboratorio biomedico",
+        "Terapista della neuro e psicomotricità dell’età evolutiva",
+        "Terapista occupazionale"
+      ],
+      "link": "https://www.smart-ecm.it/corsi/il-tempo-come-risorsa-metodi-e-strumenti-di-time-management-per-i-professionisti-sanitari",
+      "modalita": "fad-asincrona",
+      "durataOre": 20,
+      "requisiti": "Iscrizione gratuita su smart-ecm.it (0,00 €), fruizione con l'app Sillo; 14 moduli, 20 ore.",
+      "argomenti": [
+        "time management",
+        "organizzazione del lavoro",
+        "burnout"
+      ],
+      "fonteUrl": "https://ops.fvg.it/news-eventi/corso-fad-il-tempo-come-risorsa-metodi-e-strumenti-di-time-management-per-i-professionisti-sanitari.html",
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-20"
+    },
+    {
+      "id": "medicina-genere-tsrm",
+      "titolo": "La Medicina di genere nelle professioni sanitarie: appropriatezza diagnostica e personalizzazione terapeutica",
+      "ente": "FNO TSRM e PSTRP (evento n. 1653-496543)",
+      "crediti": 26,
+      "scadenza": "2027-11-09",
+      "destinatari": "Tutti gli iscritti agli Ordini TSRM e PSTRP",
+      "perTutti": false,
+      "professioni": [
+        "Fisioterapista",
+        "Logopedista",
+        "Ortottista–assistente di oftalmologia",
+        "Podologo",
+        "Terapista occupazionale",
+        "Terapista della neuro e psicomotricità dell’età evolutiva",
+        "Tecnico della riabilitazione psichiatrica",
+        "Educatore professionale",
+        "Dietista",
+        "Igienista dentale",
+        "Tecnico sanitario di laboratorio biomedico",
+        "Tecnico sanitario di radiologia medica",
+        "Tecnico audiometrista",
+        "Tecnico audioprotesista",
+        "Tecnico ortopedico",
+        "Tecnico di neurofisiopatologia",
+        "Tecnico della fisiopatologia cardiocircolatoria e perfusione cardiovascolare",
+        "Assistente sanitario",
+        "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro"
+      ],
+      "link": "https://ops.fvg.it/news-eventi/corso-fad-la-medicina-di-genere-nelle-professioni-sanitarie-appropriatezza-diagnostica-e-personalizzazione-terapeutica.html",
+      "modalita": "fad-asincrona",
+      "requisiti": "Corso attivo su alboweb.net, sezione Corsi/votazioni: serve l'accesso all'area riservata del proprio Ordine. Gratuito e aperto a tutti gli iscritti TSRM e PSTRP.",
+      "argomenti": [
+        "medicina di genere",
+        "appropriatezza"
+      ],
+      "livelloVerifica": "provider"
+    },
+    {
+      "id": "acrilammide-alimenti",
+      "titolo": "L'acrilammide negli alimenti",
+      "ente": "BS FORM S.r.l. (provider ECM 6877)",
+      "crediti": 5,
+      "scadenza": "2027-07-31",
+      "destinatari": "Medico chirurgo (igiene degli alimenti e della nutrizione; scienza dell'alimentazione e dietetica), Chimico, Biologo, Dietista",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Chimico",
+        "Biologo",
+        "Dietista"
+      ],
+      "link": "https://bsform.it/event/345/showCard",
+      "modalita": "fad-asincrona",
+      "durataOre": 5,
+      "scadenzaIscrizione": "2027-07-19",
+      "requisiti": "Gratuito, nessun prerequisito. Evento 492634, obiettivo 23 (sicurezza e igiene alimentari).",
+      "argomenti": [
+        "sicurezza alimentare",
+        "acrilammide"
+      ],
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-20"
+    },
+    {
+      "id": "micotossine-alimenti",
+      "titolo": "Contaminazione da micotossine negli alimenti: quali rischi per la salute?",
+      "ente": "BS FORM S.r.l. (provider ECM 6877)",
+      "crediti": 5,
+      "scadenza": "2027-12-15",
+      "apertura": "2026-12-24",
+      "destinatari": "Medico chirurgo (igiene degli alimenti e della nutrizione; scienza dell'alimentazione e dietetica), Chimico, Biologo, Dietista",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Chimico",
+        "Biologo",
+        "Dietista"
+      ],
+      "link": "https://bsform.it/event/351/showCard",
+      "modalita": "fad-asincrona",
+      "durataOre": 5,
+      "scadenzaIscrizione": "2027-12-13",
+      "requisiti": "Gratuito. Iscrizioni dal 24 dicembre 2026. Evento 504325.",
+      "argomenti": [
+        "sicurezza alimentare",
+        "micotossine"
+      ],
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-20"
+    },
+    {
+      "id": "latte-bevande-vegetali",
+      "titolo": "Latte e bevande vegetali: simili nell'aspetto, diversi nella composizione",
+      "ente": "BS FORM S.r.l. (provider ECM 6877)",
+      "crediti": 3,
+      "scadenza": "2027-12-15",
+      "apertura": "2026-12-27",
+      "destinatari": "Medico chirurgo (igiene degli alimenti e della nutrizione; scienza dell'alimentazione e dietetica), Chimico, Biologo, Dietista",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Chimico",
+        "Biologo",
+        "Dietista"
+      ],
+      "link": "https://bsform.it/event/353/showCard",
+      "modalita": "fad-asincrona",
+      "durataOre": 3,
+      "scadenzaIscrizione": "2027-12-12",
+      "requisiti": "Gratuito. Iscrizioni dal 27 dicembre 2026. Evento 504702.",
+      "argomenti": [
+        "sicurezza alimentare",
+        "nutrizione"
+      ],
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-20"
     }
   ]
 }
