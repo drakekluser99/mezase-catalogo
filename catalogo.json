@@ -782,6 +782,117 @@
       ],
       "livelloVerifica": "provider",
       "verificatoIl": "2026-12-20"
+    },
+    {
+      "id": "primi-1000-giorni",
+      "titolo": "La promozione dei determinanti di salute nei primi 1000 giorni di vita e il sostegno alla genitorialità",
+      "ente": "Istituto Superiore di Sanità con Zadig (SAEPE)",
+      "crediti": 10,
+      "scadenza": "2027-09-09",
+      "destinatari": "Professioni sanitarie elencate sulla pagina del corso, tra cui ostetriche, infermieri e medici",
+      "perTutti": false,
+      "professioni": [
+        "Medico chirurgo",
+        "Infermiere",
+        "Ostetrica/o",
+        "Farmacista",
+        "Assistente sanitario",
+        "Biologo",
+        "Chimico",
+        "Dietista",
+        "Educatore professionale",
+        "Fisico",
+        "Fisioterapista",
+        "Igienista dentale",
+        "Infermiere pediatrico",
+        "Logopedista",
+        "Odontoiatra",
+        "Ortottista–assistente di oftalmologia",
+        "Podologo",
+        "Psicologo",
+        "Tecnico audiometrista",
+        "Tecnico audioprotesista",
+        "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro",
+        "Tecnico della riabilitazione psichiatrica",
+        "Tecnico della fisiopatologia cardiocircolatoria e perfusione cardiovascolare",
+        "Tecnico di neurofisiopatologia",
+        "Tecnico ortopedico",
+        "Tecnico sanitario di laboratorio biomedico",
+        "Tecnico sanitario di radiologia medica",
+        "Terapista della neuro e psicomotricità dell’età evolutiva",
+        "Terapista occupazionale",
+        "Veterinario"
+      ],
+      "link": "https://www.saepe.it/corso/0-2-anni/primi-1000-giorni-vita",
+      "modalita": "fad-asincrona",
+      "durataOre": 10,
+      "requisiti": "Gratuito. Serve un account gratuito su SAEPE.",
+      "argomenti": [
+        "percorso nascita",
+        "genitorialità"
+      ],
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-24",
+      "fonteUrl": "https://www.epicentro.iss.it/formazione/masterfad"
+    },
+    {
+      "id": "hiv-ist-territorio",
+      "titolo": "Prevenzione di HIV e IST sul territorio: counselling, testing e profilassi per popolazioni chiave",
+      "ente": "DreamCom (Gruppo Dream)",
+      "crediti": 19.5,
+      "scadenza": "2027-11-29",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://www.dreamcom.it/corsi-elearning/prevenzionehivondemand/",
+      "modalita": "fad-asincrona",
+      "eventoId": "502613",
+      "durataOre": 13,
+      "requisiti": "Iscrizione gratuita. Posti limitati: controlla la disponibilità sulla pagina.",
+      "postiLimitati": true,
+      "argomenti": [
+        "infezioni sessualmente trasmesse",
+        "prevenzione"
+      ],
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-24"
+    },
+    {
+      "id": "longeviterbo-2",
+      "titolo": "Longeviterbo II: Longevity Geriatrics Laboratory",
+      "ente": "DreamCom (Gruppo Dream)",
+      "crediti": 5,
+      "scadenza": "2028-01-20",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://www.dreamcom.it/corsi-elearning/longeviterbo2026ondemand_1/",
+      "modalita": "fad-asincrona",
+      "eventoId": "505913",
+      "durataOre": 5,
+      "requisiti": "Iscrizione gratuita già aperta; i contenuti sono accessibili dal 21 gennaio 2027. Posti limitati.",
+      "postiLimitati": true,
+      "argomenti": [
+        "anziani",
+        "longevità"
+      ],
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-24"
+    },
+    {
+      "id": "sicurezza-ospedale-rischio",
+      "titolo": "La sicurezza aziendale in ambito ospedaliero: gestione del rischio, prevenzione e protezione",
+      "ente": "Ospedale Pediatrico Bambino Gesù",
+      "crediti": 8,
+      "scadenza": "2027-01-29",
+      "destinatari": "Tutte le professioni sanitarie",
+      "perTutti": true,
+      "link": "https://opbgfad.accmed.org/course/info.php?id=505",
+      "modalita": "fad-asincrona",
+      "requisiti": "Gratuito, aperto anche a chi non lavora al Bambino Gesù.",
+      "argomenti": [
+        "sicurezza sul lavoro"
+      ],
+      "livelloVerifica": "provider",
+      "verificatoIl": "2026-12-24"
     }
   ]
 }
